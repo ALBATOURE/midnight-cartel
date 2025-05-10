@@ -2,3 +2,4 @@
 
 - 2025-05-09: add batch mint support
 - 2025-05-09: update license headers
+- 2025-05-10: fix mint logic edge case
