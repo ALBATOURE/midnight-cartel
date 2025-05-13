@@ -5,3 +5,4 @@
 - 2025-05-10: fix mint logic edge case
 - 2025-05-12: add events for tracking
 - 2025-05-12: update contract compiler
+- 2025-05-13: update contract compiler
