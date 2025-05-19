@@ -7,3 +7,4 @@
 - 2025-05-12: update contract compiler
 - 2025-05-13: update contract compiler
 - 2025-05-13: add pinata upload helper
+- 2025-05-19: add events for tracking
