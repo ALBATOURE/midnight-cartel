@@ -9,3 +9,4 @@
 - 2025-05-13: add pinata upload helper
 - 2025-05-19: add events for tracking
 - 2025-05-19: add batch mint support
+- 2025-05-21: add CI workflow
