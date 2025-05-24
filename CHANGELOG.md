@@ -11,3 +11,4 @@
 - 2025-05-19: add batch mint support
 - 2025-05-21: add CI workflow
 - 2025-05-24: update README with setup instructions
+- 2025-05-24: add metadata generation script
